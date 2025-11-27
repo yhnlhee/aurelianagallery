@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <title>Aureliana Jewelry - Product Catalog</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.1.3/dist/css/bootstrap.min.css" crossorigin="anonymous">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+
+<body>
+  <header>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <a class="navbar-brand" href="index.html">
+        <img src="logo/aurelianalogo.png" width="70" height="70" alt="Aureliana Jewelry" />
+      </a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" 
+              aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ml-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html"><i class="fas fa-home"></i> Home</a></li>
+          <li class="nav-item"><a class="nav-link" href=""><i class="fas fa-shopping-cart"></i> Cart</a></li>
+          <li class="nav-item"><a class="nav-link" href=""><i class="fas fa-envelope"></i> Contact</a></li>
+          <li class="nav-item"><a class="nav-link" href=""><i class="fas fa-info-circle"></i> About</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+
+  <section class="hero-video">
+    <video autoplay muted loop playsinline class="background-video">
+      <source src="vid/aurelianavid.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+    <div class="tagline-overlay">
+      <h1>Jewelry that whispers luxury</h1>
+    </div>
+  </section>
+
+<div class="soft-divider"></div> 
+
+<div class="transition-wrapper">
+  <section class="homepage-section">
+    <div class="container-fluid">
+      <div class="row align-items-center mb-5">
+        <div class="col-lg-6 col-md-12 mb-4 mb-lg-0">
+          <img src="img/homepage1chain.png" alt="Luxury Chain Craftsmanship" loading="lazy" class="home-image img-fluid">
+        </div>
+        <div class="col-lg-6 col-md-12">
+          <div class="home-info">
+            <h2 class="home-name">The Art of Presentation</h2>
+            <p class="home-description">Our signature chains represent generations of goldsmithing expertise. Each link is forged from Mr. & Iris certified 18K gold, hand-assembled for perfect drape and movement. The meticulous attention to detail ensures both durability and timeless elegance.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="row align-items-center">
+        <div class="col-lg-6 col-md-12 mb-4 mb-lg-0 order-lg-2">
+          <img src="img/homepage1ring.png" alt="Premium Ring Craftsmanship" loading="lazy" class="home-image img-fluid">
+        </div>
+        <div class="col-lg-6 col-md-12 order-lg-1">
+          <div class="home-info">
+            <h2 class="home-name">Precision-Crafted Brilliance</h2>
+            <p class="home-description">This luxurious golden ring exemplifies our uncompromising standards. Featuring VVS-clarity diamonds hand-selected by our master jewelers and set in ethically-sourced 18K solid gold, each piece undergoes 27 quality checks before presentation.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+
+
+<section class="featured-collection-section" style="background-color: #3e3a31;">
+  <div class="soft-divider"></div>
+  <div class="container-fluid">
+    <div class="header scroll-section">
+      <h2 id="featured-header">Featured Collection</h2>
+    </div>
+    
+    <div class="row" id="productCatalog">
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-links">
+        <div>
+          <h4>Aureliana Jewelry</h4>
+          <ul>
+            <li><a href="">Terms & Conditions</a></li>
+            <li><a href="">Privacy Policy</a></li>
+            <li><a href="">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">&copy; Aureliana Jewelry 2025</div>
+    </div>
+  </footer>
+
+  <script>
+  const products = [
+    {
+      name: "Gold Necklaces",
+      tagline: "Timeless elegance, draped in gold",
+      image: "Necklace/NPG005.png",
+      link: "index.html",
+      alt: "Gold Necklace"
+    },
+    {
+      name: "Gold Rings",
+      tagline: "A circle of golden beauty",
+      image: "Ring/RPG001.png",
+      link: "index.html",
+      alt: "Gold Ring"
+    },
+    {
+      name: "Gold Bracelet",
+      tagline: "Sophistication in every loop",
+      image: "Bracelet/BPG003.png",
+      link: "index.html",
+      alt: "Gold Bracelet"
+    },
+    {
+      name: "Gold Earrings",
+      tagline: "Let every turn glimmer in gold",
+      image: "Earring/EPG007.png",
+      link: "index.html",
+      alt: "Gold Earrings"
+    },
+    {
+      name: "Rose Gold Necklaces",
+      tagline: "Grace in every glint of rose gold",
+      image: "Necklace/NPRG006.png",
+      link: "index.html",
+      alt: "Rose Gold Necklace"
+    },
+    {
+      name: "Rose Gold Rings",
+      tagline: "Endless charm in every loop",
+      image: "Ring/RPRG002.png",
+      link: "index.html",
+      alt: "Rose Gold Ring"
+    },
+    {
+      name: "Rose Gold Bracelets",
+      tagline: "Grace, wrapped around your wrist",
+      image: "Bracelet/BPRG004.png",
+      link: "index.html",
+      alt: "Rose Gold Bracelet"
+    },
+    {
+      name: "Rose Gold Earrings",
+      tagline: "Whispers of warmth in every shimmer",
+      image: "Earring/EPRG008.png",
+      link: "index.html",
+      alt: "Rose Gold Earrings"
+    }
+  ];
+
+  document.addEventListener('DOMContentLoaded', () => {
+    const catalog = document.getElementById('productCatalog');
+    
+    // Loop through products and generate HTML with Bootstrap grid
+    for (let i = 0; i < products.length; i++) {
+      const product = products[i];
+      const colDiv = document.createElement('div');
+      colDiv.className = 'col-lg-3 col-md-6 col-sm-12 mb-4';
+      
+      const productCard = document.createElement('div');
+      productCard.className = 'product-card h-100';
+      productCard.innerHTML = `
+        <img src="${product.image}" alt="${product.alt}" loading="lazy" class="img-fluid" style="width: 100%; height: auto;">
+        <div class="product-info">
+          <div class="product-name">${product.name}</div>
+          <div class="product-tagline">${product.tagline}</div>
+          <a href="${product.link}" class="shop-btn">Shop the Selection</a>
+        </div>
+      `;
+      colDiv.appendChild(productCard);
+      catalog.appendChild(colDiv);
+    }
+  });
+</script>
+
+  <script>
+  const carouselImgs = document.querySelectorAll('.carousel-image');
+  let idx = 0;
+  setInterval(() => {
+    carouselImgs[idx].classList.remove('active');
+    idx = (idx + 1) % carouselImgs.length;
+    carouselImgs[idx].classList.add('active');
+  }, 4000);
+</script>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const sections = document.querySelectorAll('section');
+
+    const options = {
+      root: null,
+      rootMargin: "0px 0px -100px 0px",
+      threshold: 0.1
+    };
+  
+    const callback = (entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');  
+        }
+      });
+    };
+  
+    const observer = new IntersectionObserver(callback, options);
+  
+    sections.forEach(sec => observer.observe(sec)); 
+  });
+</script>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const wrapper = document.querySelector('.transition-wrapper');
+
+    const options = { root: null, rootMargin: "0px 0px -100px 0px", threshold: 0.1 };
+  
+    const callback = (entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          wrapper.classList.add('active');  
+        }
+      });
+    };
+  
+    const observer = new IntersectionObserver(callback, options);
+  
+    if (wrapper) {
+      observer.observe(wrapper);
+    }
+  });
+</script>
+
+  <!-- Bootstrap JS -->
+  <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.14.3/dist/umd/popper.min.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.1.3/dist/js/bootstrap.min.js" crossorigin="anonymous"></script>
+</body>
+</html>
